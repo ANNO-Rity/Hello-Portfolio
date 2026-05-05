@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="public/icon.png" type="image/x-icon" />
+    <title>Ari Putratama | Front-End Developer & UI/UX Designer</title>
+    <!-- Bootstrap 5.3 CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <!-- LOCAL CSS ARRRGGGHHH-->
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">ARI.PUTRATAMA</a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Work</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero-section">
+      <div class="container position-relative">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <span
+              class="badge bg-primary-subtle text-primary mb-3 px-3 py-2 rounded-pill fw-bold"
+              >Open for collaboration</span
+            >
+            <h1 class="display-3 mb-4">
+              Designing digital
+              <span class="text-primary">experiences</span> that matter.
+            </h1>
+            <p class="lead text-muted mb-5 pe-lg-5">
+              I'm Ari Putratama, a Front-End Developer and UI/UX Designer
+              dedicated to building accessible, functional, and beautiful web
+              applications.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#projects" class="btn btn-primary">Browse Projects</a>
+              <a href="#contact" class="btn btn-outline-dark">Get in Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section id="about" class="py-5">
+      <div class="container py-5">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="section-header mb-4">
+              <h2 class="mb-3">Crafting code and pixels.</h2>
+              <p class="text-muted fs-5">
+                I bridge the gap between complex engineering and intuitive
+                design. My approach is user-first, ensuring every project I
+                touch is both technically sound and delightful to use.
+              </p>
+            </div>
+            <div class="row g-3">
+              <div class="col-6 col-md-4">
+                <div class="p-3 border rounded-4 text-center">
+                  <h3 class="fw-bold mb-0">3+</h3>
+                  <small class="text-muted">Years Experience</small>
+                </div>
+              </div>
+              <div class="col-6 col-md-4">
+                <div class="p-3 border rounded-4 text-center">
+                  <h3 class="fw-bold mb-0">50+</h3>
+                  <small class="text-muted">Projects Done</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h5 class="fw-bold mb-4">Technology Stack</h5>
+            <div class="d-flex flex-wrap">
+              <div class="skill-pill">
+                <i class="bi bi-code-slash text-primary"></i> JavaScript
+              </div>
+              <div class="skill-pill">
+                <i class="bi bi-layers text-primary"></i> Vue JS
+              </div>
+              <div class="skill-pill">
+                <i class="bi bi-bootstrap text-primary"></i> Bootstrap 5
+              </div>
+              <div class="skill-pill">
+                <i class="bi bi-brush text-primary"></i> Figma
+              </div>
+              <div class="skill-pill">
+                <i class="bi bi-phone text-primary"></i> Responsive Design
+              </div>
+              <div class="skill-pill">
+                <i class="bi bi-github text-primary"></i> Git/GitHub
+              </div>
+              <div class="skill-pill">
+                <i class="bi bi-lightning text-primary"></i> Beauty and
+                Functionality
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-light">
+      <div class="container py-5">
+        <div class="section-header text-center">
+          <h2>Selected Work</h2>
+          <p class="text-muted">
+            A collection of things I've built with passion.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card">
+              <div class="project-img-wrapper">
+                <img src="public/Weather App.jpg" alt="Weather App Project" />
+              </div>
+              <div class="card-body p-4">
+                <span class="tag">A Precision Weather App</span>
+                <h5 class="fw-bold">Pro Weather App</h5>
+                <p class="text-muted small">
+                  Real-time weather insights with a sleek, user-friendly
+                  interface.
+                </p>
+                <a
+                  href="https://pro-weather-app.elusivejonathanaris.workers.dev"
+                  class="text-primary text-decoration-none fw-bold small"
+                  >View Case Study <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card">
+              <div class="project-img-wrapper">
+                <img src="public/Math.jpg" alt="Gamification Project" />
+              </div>
+              <div class="card-body p-4">
+                <span class="tag">A Simple yet a fun Game</span>
+                <h5 class="fw-bold">Kraeplin Game</h5>
+                <p class="text-muted small">
+                  A modern take on the classic Kraeplin game, built with
+                  interactive JavaScript and engaging visuals.
+                </p>
+                <a
+                  href="https://kraeplin-game.pages.dev/"
+                  class="text-primary text-decoration-none fw-bold small"
+                  >View Project <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card">
+              <div class="project-img-wrapper">
+                <img
+                  src="public/font downloader.jpg"
+                  alt="Homemade Airbus Font Downloader Project"
+                />
+              </div>
+              <div class="card-body p-4">
+                <span class="tag">UI/UX Design</span>
+                <h5 class="fw-bold">Homemade Airbus Font Downloader</h5>
+                <p class="text-muted small">
+                  A web tool that allows users to download custom fonts inspired
+                  by the iconic Airbus logo, designed with a focus on simplicity
+                  and user experience.
+                </p>
+                <a
+                  href="https://anno-rity.github.io/Airbus-Logo-Font-downloader/"
+                  class="text-primary text-decoration-none fw-bold small"
+                  >View Designs <i class="bi bi-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-6 text-center">
+            <div class="section-header">
+              <h2>Let's build something.</h2>
+              <p class="text-muted">
+                Currently available for freelance projects and full-time
+                opportunities.
+              </p>
+            </div>
+            <div class="card border-0 shadow-sm p-4 rounded-4 bg-white">
+              <form id="contactForm">
+                <div class="mb-3 text-start">
+                  <label class="form-label fw-bold">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="John Doe"
+                    required
+                  />
+                </div>
+                <div class="mb-3 text-start">
+                  <label class="form-label fw-bold">Email Address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="hello@example.com"
+                    required
+                  />
+                </div>
+                <div class="mb-4 text-start">
+                  <label class="form-label fw-bold">Message</label>
+                  <textarea
+                    class="form-control"
+                    rows="4"
+                    placeholder="Tell me about your project..."
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 py-3">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-white border-top">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <h5 class="fw-bold text-primary mb-1">ARI.P</h5>
+            <p class="text-muted small mb-0">
+              &copy; 2026 Ari Putratama. Handcrafted with passion.
+            </p>
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+            <a
+              href="https://www.linkedin.com/in/arie-putratama-a10bb12a2/"
+              class="btn btn-light btn-sm rounded-circle mx-1"
+              ><i class="bi bi-linkedin"></i
+            ></a>
+            <a
+              href="https://github.com/ANNO-Rity"
+              class="btn btn-light btn-sm rounded-circle mx-1"
+              ><i class="bi bi-github"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Form feedback
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const btn = e.target.querySelector("button");
+          btn.innerHTML =
+            '<span class="spinner-border spinner-border-sm"></span> Sending...';
+          btn.disabled = true;
+
+          setTimeout(() => {
+            btn.innerHTML = 'Success! <i class="bi bi-check-lg"></i>';
+            btn.classList.replace("btn-primary", "btn-success");
+            e.target.reset();
+          }, 1500);
+        });
+    </script>
+  </body>
+</html>
